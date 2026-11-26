@@ -21,7 +21,7 @@ target "base" {
   context = "base/"
   tags = image_tags(image_name_prefix)
   args = {
-    BASE_IMAGE_TAG = "2026-10-28"
+    BASE_IMAGE_TAG = "2026-11-23"
   }
 }
 
